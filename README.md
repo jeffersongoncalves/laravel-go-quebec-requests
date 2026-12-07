@@ -2,6 +2,10 @@
 
 # Laravel Go Quebec Requests
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-quebec-requests?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-quebec-requests/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-quebec-requests/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-quebec-requests/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-quebec-requests?style=flat-square)](LICENSE.md)
+
 Quebec Law 25 privacy requests (ss. 27 to 34) for [Laravel for Go](https://go.laravel.com): open a request, verify the requester, fulfil access and portability (a JSON export on a disk, s. 27) or deletion (the anonymization of [laravel-go-privacy](https://github.com/jeffersongoncalves/laravel-go-privacy), s. 28) on its own, answer the other rights by hand, track the 30-day deadline (an unanswered request is deemed refused, s. 32) and list overdue requests (`quebec:requests-overdue`). Models are declared on [laravel-go-quebec](https://github.com/jeffersongoncalves/laravel-go-quebec).
 
 Go port of [jeffersongoncalves/laravel-quebec-requests](https://github.com/jeffersongoncalves/laravel-quebec-requests).
